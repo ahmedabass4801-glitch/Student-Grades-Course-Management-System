@@ -1,2 +1,17 @@
+# Build output
 *.exe
 *.o
+*.obj
+*.out
+academic_system
+
+# Runtime data written by the program (never commit real student records)
+data/database.txt
+data/backup.txt
+
+# Editor / OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
